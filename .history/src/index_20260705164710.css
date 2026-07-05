@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "NanumPenScript";
+  src: url("/NanumPenScript-Regular.ttf");
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  background: rgb(256, 256, 256);
+}
+
+body * {
+  font-family: "NanumPenScript";
+}
